@@ -35,3 +35,5 @@ O projeto adota um modelo desacoplado (Decoupled Architecture):
 1. O usuário interage com a interface estática no **GitHub Pages**.
 2. O JavaScript dispara requisições HTTPS para o servidor do **Render**.
 3. O servidor .NET processa a lógica de negócios, valida o token JWT e faz consultas seguras via SSL para o cluster MySQL no **Aiven**.
+
+NOTA: O plano do Aiven é o mais barato, logo o banco desliga as vezes, se for preciso afzer algum teste, por favor contate o criador
